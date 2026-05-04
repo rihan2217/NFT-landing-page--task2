@@ -8,9 +8,9 @@ A responsive landing page built from a Figma design reference, extended with add
 
 | Resource | URL |
 |----------|-----|
-| 🌐 Live Preview | [View Live](#) |
+| 🌐 Live Preview | [View Live](nft-landing-page-task2.vercel.app) |
 | 🎨 Figma Reference | [Open Figma](https://www.figma.com/design/U5oWZGnEQjv3ckO42dWzbV/Untitled?node-id=0-1&t=AiUq7auJiqgyDxUJ-1) |
-| 📁 GitHub Repo | [View Repository](#) |
+| 📁 GitHub Repo | [View Repository](https://github.com/rihan2217/NFT-landing-page--task2) |
 
 ---
 
@@ -51,7 +51,7 @@ A responsive landing page built from a Figma design reference, extended with add
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/rihan2217/NFT-landing-page--task2
 cd your-repo-name
 ```
 
@@ -93,6 +93,15 @@ Fully responsive across all screen sizes using Tailwind CSS utility classes and 
 | Desktop | > 1024px | ✅ |
 
 ---
+
+### Desktop
+![Desktop](./screenshots/desktop.png)
+
+### Tablet
+![Tablet](./screenshots/tablets1.png),(./screenshots/tablets2.png),(./screenshots/tablets3.png)
+
+### Mobile
+![Mobile](./screenshots/mobiles1.png),(./screenshots/mobiles2.png),(./screenshots/mobiles3.png),(./screenshots/mobiles4.png)
 
 ## 📁 Project Structure
 

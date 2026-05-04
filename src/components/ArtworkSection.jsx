@@ -2,14 +2,14 @@ import React from "react";
 
 const ArtworkSection = () => {
   return (
-    <section className="relative max-w-7xl mx-auto px-10 py-20 grid md:grid-cols-2 gap-16 items-center overflow-x-hidden">
+    <section className="relative max-w-8xl mx-auto px-10 py-20 grid md:grid-cols-2 gap-16 items-center overflow-x-hidden">
         
       {/* 🔮 Purple Glow Background */}
         <div className="absolute left-10 top-5 w-[580px] h-[470px] bg-purple-600/70 blur-[100px] rounded-full" />
       
 
       {/* 🖼️ Image */}
-      <div className="flex justify-center md:justify-start z-10">
+      <div className="flex justify-center z-10">
         <img
           src="https://img.freepik.com/premium-vector/color-bitcoin-electronic-currency-transaction-with-hand-up-concept_1322553-96394.jpg?semt=ais_hybrid&w=740&q=80"
           alt="artwork"

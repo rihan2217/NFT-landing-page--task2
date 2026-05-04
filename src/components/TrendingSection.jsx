@@ -15,7 +15,7 @@ const TrendingSection = () => {
   ];
 
   return (
-    <div className="relative overflow-hidden px-4 sm:px-6 md:px-10 lg:px-16 pt-10 md:pt-14 pb-14 font-sans max-w-7xl mx-auto">
+    <div className="relative overflow-hidden px-4 sm:px-6 md:px-10 lg:px-16 pt-10 md:pt-14 pb-14 font-sans max-w-8xl mx-auto">
 
       <div className="absolute left-0 top-140 w-[200px] h-[300px] md:w-[400px] md:h-[800px] bg-purple-600/70 blur-[100px] rounded-full" />
       <div className="absolute right-0 top-20 w-[400px] h-[400px] md:w-[600px] md:h-[500px] bg-purple-500/70 blur-[100px] rounded-full" />

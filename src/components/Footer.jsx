@@ -14,11 +14,11 @@ const navLinks = ["Explore", "Marketplace", "Artists", "Contact"];
 const Footer = () => {
   return (
     <footer
-      className="relative overflow-hidden px-5 sm:px-8 md:px-10 pt-6 pb-5 max-w-7xl mx-auto"
-      style={{
-        background:
-          "linear-gradient(135deg, #1a1228 0%, #1e1535 40%, #22183d 70%, #1a1228 100%)",
-      }}
+      className="relative overflow-hidden px-5 sm:px-8 md:px-10 pt-6 pb-5 max-w-8xl mx-auto"
+      // style={{
+      //   background:
+      //     "linear-gradient(135deg, #1a1228 0%, #1e1535 40%, #22183d 70%, #1a1228 100%)",
+      // }}
     >
       {/* Purple glow — bottom right */}
       <div

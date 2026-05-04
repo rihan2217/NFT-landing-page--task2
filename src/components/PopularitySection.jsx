@@ -16,7 +16,7 @@ const artists = [
 
   return (
     <div
-  className="font-sans flex justify-center relative max-w-7xl mx-auto">
+  className="font-sans flex justify-center relative max-w-8xl mx-auto">
     <div className="absolute left-20 top-50 w-[200px] h-[300px] md:w-[480px] md:h-[600px] bg-purple-600/70 blur-[100px] rounded-full" />
   {/* CENTER CONTAINER */}
   <div className="w-full max-w-6xl px-6 md:px-10 lg:px-16 py-10 z-10">
